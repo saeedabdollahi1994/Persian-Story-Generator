@@ -32,3 +32,13 @@ Training Epochs: 10
 Dataset Size: ~1.6MB Text
 
 Hardware: Optimized for RTX 4070 (using FP16)
+
+## 🗺️ Project Roadmap
+
+- [x] **Phase 1:** Fine-tune GPT-2 on Persian stories (Completed).
+- [x] **Phase 2:** Upgrade to **Llama-3-8B** using QLoRA (Completed).
+- [ ] **Phase 3 (In Progress):** Fix Persian grammar issues:
+    - [ ] Switch to `Viraint/Llama-3-8B-Instruct-Persian` base model.
+    - [ ] Increase LoRA rank (`r=64`) for deeper learning.
+    - [ ] Implement `hazm` normalization for dataset cleaning.
+- [ ] **Phase 4:** Deploy on Hugging Face Spaces.
